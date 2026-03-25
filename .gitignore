@@ -1,0 +1,21 @@
+node_modules
+dist
+.env.local
+.env.*.local
+*.local
+
+# Vercel
+.vercel
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor
+.idea
+.vscode
+*.swp
